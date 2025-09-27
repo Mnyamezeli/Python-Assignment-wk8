@@ -1,0 +1,8 @@
+pandas>=1.2
+numpy
+matplotlib
+seaborn
+wordcloud
+streamlit
+nltk
+python-dateutils
